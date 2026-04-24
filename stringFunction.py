@@ -1,0 +1,23 @@
+
+s = input("Enter a string: ")
+
+print("\n--- String Function  ---")
+
+print("center(20, '*')     =", s.center(20, '*'))
+print("count('a', 0, len) =", s.count('a', 0, len(s)))
+print("find('a', 0, len)  =", s.find('a', 0, len(s)))
+print("isalnum()          =", s.isalnum())
+print("isalpha()          =", s.isalpha())
+print("isdigit()          =", s.isdigit())
+print("islower()          =", s.islower())
+print("isnumeric()        =", s.isnumeric())
+print("isspace()          =", s.isspace())
+print("isupper()          =", s.isupper())
+print("len(s)             =", len(s))
+print("lower()            =", s.lower())
+print("max(s)             =", max(s))
+print("min(s)             =", min(s))
+print("replace('a','X')   =", s.replace('a', 'X'))
+print("split(' ')         =", s.split(' '))
+print("swapcase()         =", s.swapcase())
+print("upper()            =", s.upper())

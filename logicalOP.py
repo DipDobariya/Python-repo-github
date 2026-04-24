@@ -1,0 +1,6 @@
+inp1=int(input("Enter your First value : "))
+inp2=int(input("Enter your Second value : "))
+inp3=int(input("Enter your Third value : "))
+print("Answer of AND operator : " ,inp1>inp2 and inp2<inp3)
+print("Answer of OR operator : " ,inp1<inp2 or inp2>inp3)
+print("Answer of NOT operator : " , not(inp1>inp3))

@@ -1,0 +1,8 @@
+inp1=int(input("Enter your First value : "))
+inp2=int(input("Enter your Second value : "))
+print("Checks whether the value is Equal:",inp1==inp2)
+print("Checks whether the value is Not Equal :",inp1!=inp2)
+print("Checks Number is Greater :",inp1>inp2)
+print("Checks Number is Smaller :",inp1<inp2)
+print("Checks whether the number is smaller  : " , inp1<=inp2)
+print("Checks whether the number is greater : " , inp1>=inp2)
